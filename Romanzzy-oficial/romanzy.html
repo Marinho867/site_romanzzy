@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja de Perfumes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Loja de Perfumes</h1>
+    </header>
+
+    <section id="carrossel">
+        <div class="carrossel-container">
+            <div class="slide ativo" style="background-image: url('imagens/novidade1.jpg');"></div>
+            <div class="slide" style="background-image: url('imagens/novidade2.jpg');"></div>
+            <div class="slide" style="background-image: url('imagens/novidade3.jpg');"></div>
+        </div>
+    </section>
+
+    <section id="logo">
+        <img src="imagens/logo.png" alt="Logo da Loja">
+    </section>
+
+    <section id="produtos">
+        <h2>Perfumes</h2>
+        <div class="produto" onclick="detalhesProduto('produto1')">
+            <img src="imagens/perfume1.jpg" alt="Perfume 1">
+            <h3>Perfume 1</h3>
+            <p>Descrição curta</p>
+            <span>R$ 150,00</span>
+        </div>
+        <div class="produto" onclick="detalhesProduto('produto2')">
+            <img src="imagens/perfume2.jpg" alt="Perfume 2">
+            <h3>Perfume 2</h3>
+            <p>Descrição curta</p>
+            <span>R$ 200,00</span>
+        </div>
+    </section>
+
+    <footer>
+        <a href="carrinho.html" class="botao">Carrinho de Compras</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+

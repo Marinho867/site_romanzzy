@@ -1,0 +1,372 @@
+/* Estilos Gerais */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  padding: 2rem;
+}
+
+header {
+  background: #222;
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+#carousel {
+  background: none;
+  color: inherit;
+  font-size: inherit;
+  font-weight: normal;
+}
+
+#carousel .carousel-item img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+
+h1 {
+  font-size: 48px;
+  /* Tamanho grande para destaque */
+  font-weight: 700;
+  /* Negrito */
+  color: #6b6666;
+  /* Cor principal */
+  text-transform: uppercase;
+  /* Todas as letras em maiúsculas */
+  letter-spacing: 4px;
+  /* Espaçamento entre letras */
+  text-align: center;
+  /* Centraliza o texto */
+  margin: 20px 0;
+  /* Espaçamento superior e inferior */
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+  /* Sombra suave */
+  font-family: 'Cinzel', serif;
+  /* Fonte elegante */
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap');
+
+
+/* Carrossel */
+#carousell {
+  height: 300px;
+  /* Altere o valor para a altura desejada */
+}
+
+/* Reduz o tamanho do carrossel em telas maiores */
+@media (min-width: 992px) {
+  #carousel {
+    max-width: 100%;
+  }
+}
+
+/* Permite que ele use toda a largura em telas pequenas */
+@media (max-width: 991px) {
+  #carousel {
+    max-width: 100%;
+  }
+}
+
+.carousel-inner {
+  height: 100%;
+  /* Garante que o conteúdo ocupe toda a altura do carrossel */
+
+}
+
+.carousel-item img {
+  object-fit: contain;
+  /* Ajusta a imagem proporcionalmente sem cortar */
+  height: 100%;
+  /* Faz com que a imagem ocupe toda a altura do carrossel */
+  width: 100%;
+  /* Faz com que a imagem ocupe toda a largura do carrossel */
+}
+
+
+/* Logo */
+#logo {
+  display: flex;
+  flex-direction: column;
+  /* Alinha os elementos verticalmente */
+  align-items: center;
+  /* Centraliza horizontalmente */
+  text-align: center;
+  /* Centraliza o texto */
+  gap: 10px;
+  /* Espaço entre a imagem e o texto */
+}
+
+#logo img {
+  width: 500px;
+  /* Ajuste conforme necessário */
+  height: 100px;
+  /* Mantém a proporção */
+}
+
+#logo p {
+  font-size: 24px;
+  /* Tamanho maior para destaque */
+  color: #333;
+  /* Cor do texto */
+  font-weight: bold;
+  /* Negrito */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  /* Sombra suave */
+  line-height: 1.6;
+  /* Melhor espaçamento entre linhas */
+  max-width: 600px;
+  /* Limita a largura */
+}
+
+/* Produtos */
+#produtos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 20px;
+  padding: 0 20px;
+  /* Garantir algum espaçamento lateral */
+}
+
+#produtos h2 {
+  width: 100%;
+  /* Ocupa toda a largura da seção */
+  text-align: center;
+  /* Centraliza o texto */
+  font-size: 3.5em;
+  /* Aumente o tamanho da fonte para um toque sofisticado */
+  font-family: 'Georgia', serif;
+  /* Fonte serifada para um toque clássico e elegante */
+  color: #2c3e50;
+  /* Cor sofisticada para o texto */
+  text-transform: uppercase;
+  /* Faz o texto ficar em maiúsculas */
+  letter-spacing: 2px;
+  /* Aumenta o espaçamento entre as letras */
+  margin-bottom: 30px;
+  /* Maior espaço abaixo do título */
+  position: relative;
+}
+
+#produtos h2::after {
+  content: "";
+  /* Adiciona um elemento após o título */
+  position: absolute;
+  bottom: -10px;
+  /* Coloca abaixo do título */
+  left: 50%;
+  transform: translateX(-50%);
+  /* Centraliza o elemento */
+  width: 50px;
+  /* Largura da linha */
+  height: 3px;
+  /* Espessura da linha */
+  background-color: #335170;
+  /* Cor da linha */
+  border-radius: 2px;
+  /* Torna a linha um pouco arredondada nas pontas */
+}
+
+
+.produto {
+  width: 22%;
+  /* Ajuste a largura conforme necessário */
+  height: 400px;
+  /* Altura fixa para os produtos */
+  margin-bottom: 20px;
+  /* Espaço entre os produtos */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid #ddd;
+  padding: 10px;
+  box-sizing: border-box;
+  position: relative;
+  /* Necessário para o posicionamento do botão */
+}
+
+.produto img {
+  width: 100%;
+  height: 60%;
+  /* Ajusta a altura da imagem */
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.produto h3,
+.produto p,
+.produto span {
+  text-align: center;
+  margin: 5px 0;
+  flex-grow: 1;
+  /* Faz com que o conteúdo acima do botão ocupe o espaço disponível */
+}
+
+/* Botão com animação */
+.produto .botaoMasc {
+  width: 70%;
+  padding: 10px;
+  background-color: #030507;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 5px;
+  position: absolute;
+  bottom: 10px;
+  transition: background 0.3s ease, transform 0.3s ease;
+
+  display: inline-block;
+  background: #020303;
+  text-transform: uppercase;
+  font-size: 1.2rem;
+}
+
+.produto .botaoMasc:hover {
+  background-color: #1a4065;
+  transform: scale(1.05);
+  /* Aumenta ligeiramente o botão ao passar o mouse */
+  animation: pulsar 1.5s infinite;
+  /* Adiciona um efeito pulsante */
+}
+
+.produto .botaoFem {
+  width: 70%;
+  padding: 10px;
+  background-color: #030507;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 5px;
+  position: absolute;
+  bottom: 10px;
+  transition: background 0.3s ease, transform 0.3s ease;
+
+  display: inline-block;
+  background: #020303;
+  text-transform: uppercase;
+  font-size: 1.2rem;
+}
+
+.produto .botaoFem:hover {
+  background-color: #D4A5A5;
+  transform: scale(1.05);
+  /* Aumenta ligeiramente o botão ao passar o mouse */
+  animation: pulsar 1.5s infinite;
+  /* Adiciona um efeito pulsante */
+}
+
+/* Animação pulsar */
+@keyframes pulsar {
+
+  0%,
+  100% {
+    transform: scale(1);
+    /* Tamanho inicial */
+  }
+
+  50% {
+    transform: scale(1.1);
+    /* Expande no meio */
+  }
+}
+
+/* Animação nas imagens */
+.produto img {
+  width: 100%;
+  height: 60%;
+  object-fit: cover;
+  margin-bottom: 10px;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.produto img:hover {
+  transform: scale(1.1);
+  /* Aumenta ligeiramente a imagem ao passar o mouse */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  /* Adiciona uma sombra ao redor */
+}
+
+/* Outros estilos permanecem os mesmos */
+
+
+footer {
+  margin-top: 2rem;
+}
+
+/* Estilo para os produtos */
+#produtos .produto {
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#produtos .produto:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+#produtos .produto img {
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+#produtos .produto h3 {
+  font-size: 1.2rem;
+  color: #333;
+}
+
+#produtos .produto p {
+  font-size: 0.9rem;
+  color: #666;
+  margin: 10px 0;
+}
+
+#produtos .produto span {
+  display: block;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+/* Botões personalizados */
+.botaoMasc {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.3s;
+}
+
+.botaoMasc:hover {
+  background-color: #0056b3;
+}
+
+.botaoFem {
+  background-color: #e83e8c;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.3s;
+}
+
+.botaoFem:hover {
+  background-color: #b02a65;
+}
